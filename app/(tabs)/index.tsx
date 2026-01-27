@@ -12,7 +12,18 @@ export default function Index() {
         />
       <Text style={styles.title}>🐵 Tervetuloa! 🐵</Text>
       <Pressable style={styles.button} onPress={() => router.push("../info")}>
-        <Text style={styles.buttonText}>Aloita</Text>
+        <Text style={styles.buttonText}>INFO</Text>
+      </Pressable>
+
+      <View style={styles.infoBox}>
+        <Text style={styles.infoTitle}>Mitä tällä applikaatiolla voi tehdä?</Text>
+        <Text style={styles.infoText}>🎮 Pelata hauskoja pelejä</Text>
+        <Text style={styles.infoText}>🧠 Oppia uusia asioita</Text>
+        <Text style={styles.infoText}>🐵 Tavata apinaystäviä</Text>
+      </View>
+
+      <Pressable style={styles.button} onPress={() => router.push("../gameselect")}>
+        <Text style={styles.buttonText}>PELIN VALINTA</Text>
       </Pressable>
     </View>
   );
@@ -42,10 +53,34 @@ const styles = StyleSheet.create({
     paddingHorizontal: 40,
     paddingVertical: 14,
     borderRadius: 16,
+    marginTop: 20,
   },
   buttonText: {
     color: "white",
     fontSize: 20,
     fontWeight: "700",
   },
+
+  infoBox: {
+    marginTop: 24,
+    backgroundColor: "#FFFFFF",
+    padding: 16,
+    borderRadius: 16,
+    shadowColor: "#000",
+    shadowOpacity: 0.1,
+    shadowRadius: 6,
+    elevation: 4,
+  },
+
+  infoTitle: {
+    fontSize: 18,
+    fontWeight: "700",
+    marginBottom: 8,
+    textAlign: "center",
+  },
+
+  infoText: {
+    fontSize: 16,
+    marginBottom: 4,
+  }
 });

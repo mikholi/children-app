@@ -1,9 +1,21 @@
-import { Text, View } from "react-native";
+import { StyleSheet, View } from "react-native";
 
 export default function InfoScreen() {
     return (
-        <View style={{ flex: 1, justifyContent: "center", alignItems:"center"}}>
-            <Text style={{ fontSize: 32, textAlign: "center"}}>Tähän tulee info applikaatiosta sun muista jutuista</Text>
+        <View style={styles.container}>
+            
+
         </View>
     );
+
+    
 }
+
+const styles = StyleSheet.create({
+    container: {
+        flex: 1,
+        justifyContent: "center",
+        alignItems: "center",
+        backgroundColor: "#AEE6F9",
+    }
+})
