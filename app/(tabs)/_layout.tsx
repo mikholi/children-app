@@ -5,19 +5,17 @@ export default function TabsLayout() {
   return (
     <Tabs screenOptions={{ headerShown: false }}>
       <Tabs.Screen
-        name="numbers"
+        name="index"
         options={{
-          title: "Numerot",
-          tabBarIcon: () => <Text style={{ fontSize: 24 }}>🔢</Text>,
+          title: "Aloitussivu",
+          tabBarIcon: () => <Text style={{ fontSize: 20 }}>🏠</Text>,
         }}
       />
-      <Tabs.Screen
-        name="letters"
-        options={{
-          title: "Aakkoset",
-          tabBarIcon: () => <Text style={{ fontSize: 24 }}>🔤</Text>,
-        }}
-      />
+
+      {/* Nämä eivät näy tabbarissa, mutta ovat silti tabien sisällä */}
+      <Tabs.Screen name="info" options={{ href: null }} />
+      <Tabs.Screen name="letters" options={{ href: null }} />
+      <Tabs.Screen name="numbers" options={{ href: null }} />
     </Tabs>
   );
 }

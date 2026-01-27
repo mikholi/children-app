@@ -11,7 +11,7 @@ export default function Index() {
         resizeMode="contain"
         />
       <Text style={styles.title}>🐵 Tervetuloa! 🐵</Text>
-      <Pressable style={styles.button} onPress={() => router.push("/(tabs)/NumbersScreen")}>
+      <Pressable style={styles.button} onPress={() => router.push("../info")}>
         <Text style={styles.buttonText}>Aloita</Text>
       </Pressable>
     </View>
