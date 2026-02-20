@@ -1,5 +1,5 @@
 import { useRouter } from "expo-router";
-import { Image, Pressable, StyleSheet, View } from "react-native";
+import { Image, Pressable, StyleSheet, Text, View, } from "react-native";
 
 export default function GameSelect() {
 
@@ -17,6 +17,9 @@ export default function GameSelect() {
 
     return (
         <View style={styles.container}>
+            <Text style={styles.button}>
+                <Text style={styles.buttonText}>AAKKOSPELI</Text>
+            </Text>
             <Pressable onPress={handleAlphabetPress}>
                 <Image
                     source={require("../../assets/images/game_select_alphabets.png")}
@@ -24,7 +27,9 @@ export default function GameSelect() {
                     resizeMode="contain"
                 />
             </Pressable>
-
+            <Text style={styles.button}>
+                <Text style={styles.buttonText}>MATIKKAPELI</Text>
+            </Text>
             <Pressable onPress={handleNumbersPressed}>
                 <Image
                     source={require("../../assets/images/game_select_numbers.png")}
@@ -32,6 +37,11 @@ export default function GameSelect() {
                     resizeMode="contain"
                 />
             </Pressable>
+            <View style={styles.infoBox}>
+                <Text style={styles.infoText}>
+                    Valitse ylläolevista kuvista kumpaa peliä haluat pelata. 🙂
+                </Text>
+            </View>
         </View>
     );
 }
@@ -46,13 +56,42 @@ const styles = StyleSheet.create({
     image_numbers: {
         width: 150,
         height: 180,
-        marginBottom: 20,
+        marginBottom: 10,
         borderRadius: 24,
+        
     },
     image_alpha: {
         width: 150,
         height: 180,
-        marginBottom: 20,
+        marginBottom: 1,
         borderRadius: 24,
-    }
+    },
+    infoBox: {
+    marginTop: 4,
+    backgroundColor: "#FFFFFF",
+    padding: 16,
+    borderRadius: 16,
+    shadowColor: "#000",
+    shadowOpacity: 0.1,
+    shadowRadius: 6,
+    elevation: 4,
+    maxWidth: 260,
+  },
+  infoText: {
+    textAlign:"center",
+    fontSize: 16,
+    marginBottom: 4,
+  },
+  button: {
+    backgroundColor: "#FF6F61",
+    paddingHorizontal: 40,
+    paddingVertical: 14,
+    borderRadius: 16,
+    marginTop: 20,
+  },
+  buttonText: {
+    color: "white",
+    fontSize: 20,
+    fontWeight: "700",
+  },
 });
