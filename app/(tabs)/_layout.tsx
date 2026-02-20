@@ -24,6 +24,7 @@ export default function TabsLayout() {
       <Tabs.Screen name="letters" options={{ href: null }} />
       <Tabs.Screen name="numbers" options={{ href: null }} />
       <Tabs.Screen name="gameselect" options={{ href: null }} />
+      <Tabs.Screen name="components/Header" options={{ href: null}} />
     </Tabs>
   );
 }

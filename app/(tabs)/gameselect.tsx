@@ -1,5 +1,6 @@
 import { useRouter } from "expo-router";
 import { Image, Pressable, StyleSheet, Text, View, } from "react-native";
+import Header from "./components/Header";
 
 export default function GameSelect() {
 
@@ -16,7 +17,9 @@ export default function GameSelect() {
     };
 
     return (
+        
         <View style={styles.container}>
+            <Header />
             <Text style={styles.button}>
                 <Text style={styles.buttonText}>AAKKOSPELI</Text>
             </Text>
@@ -65,9 +68,9 @@ const styles = StyleSheet.create({
         height: 180,
         marginBottom: 1,
         borderRadius: 24,
+        marginTop: 15,
     },
     infoBox: {
-    marginTop: 4,
     backgroundColor: "#FFFFFF",
     padding: 16,
     borderRadius: 16,
