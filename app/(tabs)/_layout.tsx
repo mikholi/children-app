@@ -1,30 +1,51 @@
 import { Tabs } from "expo-router";
-import { Text } from "react-native";
+import { Image, Text, View } from "react-native";
+
+function ThinHeader() {
+  return (
+    <View
+      style={{
+        height: 60,
+        backgroundColor: "white",
+        justifyContent: "center",
+        alignItems: "center",
+      }}
+    >
+      <Image
+        source={require("../../assets/images/title_picture.png")}
+        style={{
+          height: 182,      // logon korkeus (säädä tätä)
+          resizeMode: "contain",
+        }}
+      />
+    </View>
+  );
+}
 
 export default function TabsLayout() {
   return (
-    <Tabs screenOptions={{ headerShown: false }}>
+    <Tabs screenOptions={{ headerShown: true }}>
       <Tabs.Screen
         name="index"
         options={{
-          title: "Aloitus",
+          header: () => <ThinHeader />,
           tabBarIcon: () => <Text style={{ fontSize: 20 }}>🏠</Text>,
         }}
       />
+
       <Tabs.Screen  
         name="highscores"
         options={{
-          title: "Huipputulokset",
-          tabBarIcon: () => <Text style={{ fontSize: 20,}}>✅</Text>
+          header: () => <ThinHeader />,
+          tabBarIcon: () => <Text style={{ fontSize: 20 }}>✅</Text>
         }}
       />
 
-      {/* piilotetut navbarin linkit, ota myöhemmin käyttöön jos tarvii*/}
-      <Tabs.Screen name="info" options={{ href: null }} />
-      <Tabs.Screen name="letters" options={{ href: null }} />
-      <Tabs.Screen name="numbers" options={{ href: null }} />
-      <Tabs.Screen name="gameselect" options={{ href: null }} />
-      <Tabs.Screen name="components/Header" options={{ href: null}} />
+      <Tabs.Screen name="info" options={{ href: null, header: () => <ThinHeader /> }} />
+      <Tabs.Screen name="letters" options={{ href: null, header: () => <ThinHeader /> }} />
+      <Tabs.Screen name="numbers" options={{ href: null, header: () => <ThinHeader /> }} />
+      <Tabs.Screen name="gameselect" options={{ href: null, header: () => <ThinHeader /> }} />
+      <Tabs.Screen name="components/Header" options={{ href: null }} />
     </Tabs>
   );
 }
