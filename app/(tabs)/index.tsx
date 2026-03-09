@@ -11,7 +11,7 @@ export default function Index() {
         style={styles.image}
         resizeMode="contain"
         />
-      <Text style={styles.title}>🐵 Tervetuloa! 🐵</Text>
+      <Text style={styles.title}>🐵 TERVETULOA! 🐵</Text>
       <Pressable style={styles.button} onPress={() => router.push("../info")}>
         <Text style={styles.buttonText}>INFO</Text>
       </Pressable>
@@ -46,7 +46,7 @@ const styles = StyleSheet.create({
   },
   title: {
     fontSize: 32,
-    fontWeight: "800",
+    fontWeight: "900",
     marginBottom: 20,
   },
   button: {

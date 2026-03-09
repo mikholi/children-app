@@ -28,6 +28,7 @@ export default function TabsLayout() {
       <Tabs.Screen
         name="index"
         options={{
+          title: "Koti",
           header: () => <ThinHeader />,
           tabBarIcon: () => <Text style={{ fontSize: 20 }}>🏠</Text>,
         }}
@@ -36,8 +37,9 @@ export default function TabsLayout() {
       <Tabs.Screen  
         name="highscores"
         options={{
+          title: "Tulokset",
           header: () => <ThinHeader />,
-          tabBarIcon: () => <Text style={{ fontSize: 20 }}>✅</Text>
+          tabBarIcon: () => <Text style={{ fontSize: 20 }}>🏆</Text>
         }}
       />
 
